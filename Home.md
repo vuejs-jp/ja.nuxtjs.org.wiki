@@ -7,18 +7,20 @@
 ### Step 1. 翻訳対象 Issue を選択する
 
 1. [GitHub Issues](https://github.com/vuejs-jp/ja.nuxtjs.org/issues) からアサインされていない Issue を選択します。
-1. 選択した Issue で「翻訳やります！」的なコメントで宣言します :raising_hand:（`vuejs/jp.nuxtjs.org` のメンテナは、GitHub の assign 機能で self assign で OK）
+1. 選択した Issue で「翻訳やります！」的なコメントで宣言します :raising_hand:（`vuejs/ja.nuxtjs.org` のメンテナは、GitHub の assign 機能で self assign で OK）
 
 ### Step 2. 翻訳する
 
-1. [nuxt/nuxt.org](https://github.com/nuxt/nuxt.org) リポジトリをフォークします
+1. [nuxt/nuxtjs.org](https://github.com/nuxt/nuxtjs.org) リポジトリをフォークします
 1. master ブランチからトピックブランチを作成します
 1. 翻訳します
 1. コミットして
 1. フォークした自分のリポジトリに Push します
-1. `nuxt/nuxt.org:master` ブランチに対してプルリクエストを送ります
+1. `nuxt/nuxtjs.org:master` ブランチに対してプルリクエストを送ります
 1. レビューで指摘事項があれば修正等の対応をします
 1. レビューで OK ならばマージされて内容がデプロイされてドキュメントに反映されます :tada:
+
+翻訳で分からないことがあれば遠慮なくメンテナに聞いてください
 
 ### プルリクエストの作成について
 
@@ -26,6 +28,12 @@
 - プルリクエスト冒頭でメンテナ @inouetakuya @aytdm @53able にメンションを飛ばしてください
 - `resolve https://github.com/vuejs-jp/ja.nuxtjs.org/issues/xxx` といった形式で該当する Issue へのリンクを記載してください
   - このような形式でリンクを記載すると GitHub の機能により、プルリクエストがマージされたときに、対応する Issue がクローズされて助かります :pray:
+
+## vuejs/ja.nuxtjs.org のメンテナ
+
+* @inouetakuya
+* @aytdm
+* @53able
 
 ## 参考
 
