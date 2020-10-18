@@ -29,7 +29,7 @@
 - `resolve https://github.com/vuejs-jp/ja.nuxtjs.org/issues/xxx` といった形式で該当する Issue へのリンクを記載してください
   - このような形式でリンクを記載すると GitHub の機能により、プルリクエストがマージされたときに、対応する Issue がクローズされて助かります :pray:
 
-## vuejs/ja.nuxtjs.org のメンテナ
+## vuejs-jp/ja.nuxtjs.org のメンテナ
 
 * @inouetakuya
 * @aytdm
