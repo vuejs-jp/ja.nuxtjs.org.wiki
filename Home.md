@@ -7,7 +7,7 @@
 ### Step 1. 翻訳対象 Issue を選択する
 
 1. GitHub Issues から [`help wanted` ラベルが付いている Issue](https://github.com/vuejs-jp/ja.nuxtjs.org/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)（= アサインされていない Issue です）を選択します。
-1. 選択した Issue で「翻訳やります！」的なコメントで宣言します :raising_hand:（`vuejs/ja.nuxtjs.org` のメンテナは、GitHub の assign 機能で self assign で OK）
+1. 選択した Issue で「翻訳やります！」的なコメントで宣言します :raising_hand:（[`vuejs-jp/ja.nuxtjs.org` のメンテナ](https://github.com/vuejs-jp/ja.nuxtjs.org/wiki#vuejs-jpjanuxtjsorg-%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A)は、GitHub の assign 機能で self assign で OK）
 
 ### Step 2. 翻訳する
 
@@ -21,6 +21,10 @@
 1. レビューで OK ならばマージされて内容がデプロイされてドキュメントに反映されます :tada:
 
 翻訳で分からないことがあれば遠慮なくメンテナに聞いてください
+
+### コミットについて
+
+- 一ファイル丸ごと翻訳する場合や翻訳範囲が広い場合は、翻訳対象の原文のみのコミットをまず作成いただけると助かります。
 
 ### プルリクエストの作成について
 
