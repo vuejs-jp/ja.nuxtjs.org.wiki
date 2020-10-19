@@ -1,4 +1,4 @@
-# [WIP] Nuxt.js 公式ドキュメント日本語翻訳ガイド
+# Nuxt.js 公式ドキュメント日本語翻訳ガイド
 
 ようこそ！翻訳プロジェクトに貢献してくださる方は、以下の内容をご一読ください。
 
@@ -6,7 +6,7 @@
 
 ### Step 1. 翻訳対象 Issue を選択する
 
-1. [GitHub Issues](https://github.com/vuejs-jp/ja.nuxtjs.org/issues) からアサインされていない Issue を選択します。
+1. GitHub Issues から [`help wanted` ラベルが付いている Issue](https://github.com/vuejs-jp/ja.nuxtjs.org/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)（= アサインされていない Issue です）を選択します。
 1. 選択した Issue で「翻訳やります！」的なコメントで宣言します :raising_hand:（`vuejs/ja.nuxtjs.org` のメンテナは、GitHub の assign 機能で self assign で OK）
 
 ### Step 2. 翻訳する
