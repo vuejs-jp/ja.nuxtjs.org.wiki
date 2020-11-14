@@ -26,7 +26,9 @@
 
 ### 翻訳について
 
-- [JTF日本語標準スタイルガイド（翻訳用）](https://www.jtf.jp/tips/styleguide) に準拠しています。
+- 基本的に [JTF日本語標準スタイルガイド（翻訳用）](https://www.jtf.jp/tips/styleguide) に準拠しています。
+- ただし [Vue.js 公式サイト日本語翻訳ガイド](https://github.com/vuejs/jp.vuejs.org/blob/lang-ja/CONTRIBUTING.md) に合わせて一部変更します。
+  - [翻訳のゆらぎ & トーン](https://github.com/vuejs/jp.vuejs.org/blob/lang-ja/CONTRIBUTING.md#%E7%BF%BB%E8%A8%B3%E3%81%AE%E3%82%86%E3%82%89%E3%81%8E--%E3%83%88%E3%83%BC%E3%83%B3) の項を参照してください。
 
 ### コミットについて
 
