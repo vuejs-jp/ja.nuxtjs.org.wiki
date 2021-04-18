@@ -10,6 +10,8 @@
 
 ## メンテナになったらすること
 
+- [CODEOWNER](https://github.com/nuxt/nuxtjs.org/blob/99c1a42b860e9bd8d1db0a5e121f7c599529c340/.github/CODEOWNERS#L17) にアカウントを登録＆権限付与を依頼
+  - 権限付与は `@pi0` さんに依頼すると対応してくれるはず
 - [ja.nuxtjs.org に作成された issue](https://github.com/vuejs-jp/ja.nuxtjs.org/issues) のトリアージ
   - 補足があればコメントしたり、ラベルをつけたり
   - 時には翻訳不要なものもあるので修正内容をみて判断します
